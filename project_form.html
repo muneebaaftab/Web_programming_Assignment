@@ -1,0 +1,65 @@
+<!-- Roll No: S3F23UBSCS039 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Expense - Family Budget Tracker</title>
+</head>
+<body>
+
+    <h2>Add New Family Expense</h2>
+
+    <!-- Form starts. Method is GET for first test -->
+    <form action="quote.php" method="POST">
+
+        <!-- 1. Text Field -->
+        <label for="member_name">Member Name:</label>
+        <input type="text" id="member_name" name="member_name" required>
+        <br><br>
+
+        <!-- 2. Date Field (Requirement says email OR date) -->
+        <label for="expense_date">Expense Date:</label>
+        <input type="date" id="expense_date" name="expense_date" required>
+        <br><br>
+
+        <!-- 3. Dropdown Menu (DESCENDING ORDER because 2nd last digit is 3/ODD) -->
+        <label for="expense_category">Select Category:</label>
+        <select id="expense_category" name="expense_category">
+            <option value="Utilities">Utilities</option>
+            <option value="Transport">Transport</option>
+            <option value="Health">Health</option>
+            <option value="Groceries">Groceries</option>
+            <option value="Education">Education</option>
+        </select>
+        <br><br>
+
+        <!-- 4. Radio Buttons (Only ONE choice allowed) -->
+        <label>Payment Method:</label>
+        <input type="radio" name="payment_method" value="Cash" checked> Cash
+        <input type="radio" name="payment_method" value="Card"> Card
+        <input type="radio" name="payment_method" value="Online"> Online
+        <br><br>
+
+        <!-- 5. Checkboxes (MULTIPLE choices allowed) -->
+        <label>Expense Type:</label>
+        <input type="checkbox" name="expense_type[]" value="Fixed"> Fixed
+        <input type="checkbox" name="expense_type[]" value="Variable"> Variable
+        <input type="checkbox" name="expense_type[]" value="Urgent"> Urgent
+        <br><br>
+
+        <!-- 6. Textarea -->
+        <label for="notes">Add Notes:</label><br>
+        <textarea id="notes" name="notes" rows="3" cols="30"></textarea>
+        <br><br>
+
+        <!-- 7. Hidden Field (Roll Number - Required by assignment) -->
+        <input type="hidden" name="roll_no" value="S3F23UBSCS039">
+
+        <!-- 8. Submit & Reset Buttons -->
+        <input type="submit" value="Submit Expense">
+        <input type="reset" value="Reset Form">
+
+    </form>
+
+</body>
+</html>
