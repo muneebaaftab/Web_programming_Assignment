@@ -8,7 +8,6 @@
 <body>
 
     <h2>Family Expense Estimate / Fee Slip</h2>
-
     <?php
     // 1. Variables for 3 items
     $groceries = 18000;
@@ -21,7 +20,6 @@
     // 3. Grand Total
     $grand_total = $groceries + $utilities + $transport + $booking_charge;
     ?>
-
     <table border="1" cellpadding="5">
         <tr>
             <th>Expense Item</th>
@@ -48,20 +46,16 @@
             <th><?php echo $grand_total; ?></th>
         </tr>
     </table>
-
     <br>
     
     <p><strong>Date Generated:</strong> <?php echo date("d-m-Y"); ?></p>
-
-    <!-- ========================================== -->
-    <!-- Yahan se Form ka data receive ho raha hai  -->
-    <!-- ========================================== -->
+    <!--Recieving form data -->
     
     <br><hr><br>
     <h3>Submitted Form Details (Received via POST):</h3>
     
     <?php
-    // Check karte hain ke form submit hua hai ya nahi
+    // Check whether the form has submit or not
     if ($_SERVER["REQUEST_METHOD"] == "POST") {
         
         // Values ko variables mein le rahe hain
@@ -87,7 +81,7 @@
         echo "<p><strong>Notes:</strong> " . htmlspecialchars($notes) . "</p>";
         
     } else {
-        // Agar koi form submit kiye bina direct aya hai
+         // without submitting form. direct come
         echo "<p>No form data submitted yet. Please submit the form first.</p>";
     }
     ?>
